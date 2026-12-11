@@ -49,11 +49,9 @@
       integrity="sha256-i1+4qU2G2860dGGIOJscdC30s9beBXjFfzjWLjBRsBg="
       crossorigin="anonymous"
     />
-    <link
-      rel="stylesheet"
-      type="text/css"
-      href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons"
-    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" />
 
     <!-- Code Syntax Highlighting -->
     <link
@@ -65,16 +63,14 @@
 
     <!-- Styles -->
 
-    <link
-      rel="shortcut icon"
-      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚛️</text></svg>"
-    />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon-48.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png" />
+    <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
 
     <link rel="stylesheet" href="/assets/css/main.css" />
-    <link
-      rel="canonical"
-      href="https://Nishi-Kanta-Paul.github.io/experience/"
-    />
+    <link rel="canonical" href="https://nishi-kanta-paul.github.io/experience/" />
 
     <!-- Dark Mode -->
 
@@ -87,6 +83,7 @@
 
     <script src="/assets/js/theme.js"></script>
     <script src="/assets/js/dark_mode.js"></script>
+    <link rel="stylesheet" href="/assets/css/site.css" />
   </head>
 
   <!-- Body -->
@@ -96,11 +93,7 @@
       <!-- Nav Bar -->
       <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top">
         <div class="container">
-          <a
-            class="navbar-brand title font-weight-lighter"
-            href="https://Nishi-Kanta-Paul.github.io/"
-            ><span class="font-weight-bold">Nishi Kanta</span> Paul</a
-          >
+          <a class="navbar-brand brand" href="/">Nishi Kanta Paul</a>
           <!-- Navbar Toggle -->
           <button
             class="navbar-toggler collapsed ml-auto"
@@ -166,10 +159,15 @@
     </header>
 
     <!-- Content -->
-    <div class="container mt-5">
+    <div class="container">
       <div class="post">
-        <header class="post-header">
-          <h1 class="post-title">Professional Experience</h1>
+        <header class="page-header">
+          <p class="page-eyebrow">Experience</p>
+          <h1 class="page-title">Research, industry and teaching</h1>
+          <p class="page-lead">
+            Medical AI research with NIMISHES Lab, Washington State University and Elite Research Lab;
+            full-stack engineering at Brain Station 23 PLC; and teaching in robotics, IoT and algorithms.
+          </p>
         </header>
 
         <article>
@@ -190,8 +188,9 @@
                       Washington State University — School of Electrical
                       Engineering and Computer Science
                     </h5>
-                    <p class="text-muted mb-0">
-                      <i class="far fa-calendar-alt mr-2"></i>June 2026 – Present
+                    <p class="text-muted mb-0 exp-meta">
+                      <span><i class="far fa-calendar-alt mr-2"></i>June 2026 – Present</span>
+                      <span><i class="fas fa-map-marker-alt mr-2"></i>Washington, USA (remote)</span>
                     </p>
                   </div>
                 </div>
@@ -222,13 +221,21 @@
                 >
                   <div>
                     <h4 class="mb-1">Founder &amp; Research Lead</h4>
-                    <h5 class="text-primary mb-2">
-                      <a href="https://nimishes-lab.vercel.app/" target="_blank">NIMISHES Lab</a>
-                    </h5>
-                    <p class="text-muted mb-0">
-                      <i class="far fa-calendar-alt mr-2"></i>April 2026 – Present
+                    <h5 class="text-primary mb-2">NIMISHES Lab</h5>
+                    <p class="text-muted mb-0 exp-meta">
+                      <span><i class="far fa-calendar-alt mr-2"></i>April 2026 – Present</span>
+                      <span><i class="fas fa-map-marker-alt mr-2"></i>Dhaka, Bangladesh</span>
                     </p>
                   </div>
+                  <a
+                    href="https://nimishes-lab.vercel.app/"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-outline-primary btn-sm"
+                    title="Visit the NIMISHES Lab website"
+                  >
+                    <i class="fas fa-external-link-alt mr-1"></i>Lab website
+                  </a>
                 </div>
                 <p class="mb-2">
                   Independent research lab working on efficient, explainable deep learning for high-stakes decisions in medical imaging, biosignals, and trustworthy AI.
@@ -261,15 +268,24 @@
                 >
                   <div>
                     <h4 class="mb-1">Elite Research Lab</h4>
-                    <p class="text-muted mb-0">
-                      <i class="far fa-calendar-alt mr-2"></i>December 2025 – Present
-                      &nbsp;·&nbsp; 3 roles
+                    <p class="text-muted mb-0 exp-meta">
+                      <span><i class="far fa-calendar-alt mr-2"></i>December 2025 – Present &nbsp;·&nbsp; 3 roles</span>
+                      <span><i class="fas fa-map-marker-alt mr-2"></i>New York, USA &amp; Dhaka, Bangladesh</span>
                     </p>
                   </div>
+                  <a
+                    href="https://elitelab.ai/team/research"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-outline-primary btn-sm"
+                    title="View the Elite Research Lab team page"
+                  >
+                    <i class="fas fa-external-link-alt mr-1"></i>Team page
+                  </a>
                 </div>
 
                 <!-- Role: Research Assistant (current) -->
-                <div class="pl-3 mb-4" style="border-left: 3px solid #007bff">
+                <div class="pl-3 mb-4" style="border-left: 3px solid var(--accent)">
                   <div
                     class="d-flex justify-content-between align-items-baseline flex-wrap mb-1"
                   >
@@ -302,7 +318,7 @@
                 </div>
 
                 <!-- Role: Junior Research Assistant (past) -->
-                <div class="pl-3 mb-4" style="border-left: 3px solid #dee2e6">
+                <div class="pl-3 mb-4" style="border-left: 3px solid var(--border)">
                   <div
                     class="d-flex justify-content-between align-items-baseline flex-wrap mb-1"
                   >
@@ -342,7 +358,7 @@
                 </div>
 
                 <!-- Role: Research Intern (past) -->
-                <div class="pl-3" style="border-left: 3px solid #dee2e6">
+                <div class="pl-3" style="border-left: 3px solid var(--border)">
                   <div
                     class="d-flex justify-content-between align-items-baseline flex-wrap mb-1"
                   >
@@ -380,11 +396,12 @@
                   <div>
                     <h4 class="mb-1">Undergraduate Thesis Researcher</h4>
                     <h5 class="text-primary mb-2">
-                      AUST &amp; Monash University (Fellow Institute), Dhaka,
-                      Bangladesh
+                      Ahsanullah University of Science and Technology (AUST) &amp;
+                      Monash University (Fellow Institute)
                     </h5>
-                    <p class="text-muted mb-0">
-                      <i class="far fa-calendar-alt mr-2"></i>2023 - 2024
+                    <p class="text-muted mb-0 exp-meta">
+                      <span><i class="far fa-calendar-alt mr-2"></i>2023 – 2024</span>
+                      <span><i class="fas fa-map-marker-alt mr-2"></i>Dhaka, Bangladesh</span>
                     </p>
                   </div>
                 </div>
@@ -424,9 +441,9 @@
                   <div>
                     <h4 class="mb-1">Software Engineer II</h4>
                     <h5 class="text-primary mb-2">Brain Station 23 PLC</h5>
-                    <p class="text-muted mb-0">
-                      <i class="far fa-calendar-alt mr-2"></i>September 2026 -
-                      Present
+                    <p class="text-muted mb-0 exp-meta">
+                      <span><i class="far fa-calendar-alt mr-2"></i>September 2026 – Present</span>
+                      <span><i class="fas fa-map-marker-alt mr-2"></i>Dhaka, Bangladesh</span>
                     </p>
                     <ul class="list-unstyled ml-3 mt-3">
                       <li class="mb-2">
@@ -440,7 +457,7 @@
                     </ul>
                     <h4 class="mb-1 mt-3">Software Engineer I &mdash; Brain Station 23 PLC</h4>
                     <p class="text-muted mb-0">
-                      <i class="far fa-calendar-alt mr-2"></i>March 2025 - August 2026
+                      <i class="far fa-calendar-alt mr-2"></i>March 2025 – August 2026
                     </p>
                   </div>
                 </div>
@@ -577,9 +594,9 @@
                     <h5 class="text-primary mb-2">
                       International Standard University (ISU)
                     </h5>
-                    <p class="text-muted mb-0">
-                      <i class="far fa-calendar-alt mr-2"></i>January 2026 -
-                      Present
+                    <p class="text-muted mb-0 exp-meta">
+                      <span><i class="far fa-calendar-alt mr-2"></i>January 2026 – Present</span>
+                      <span><i class="fas fa-map-marker-alt mr-2"></i>Dhaka, Bangladesh</span>
                     </p>
                   </div>
                   <a
@@ -621,9 +638,9 @@
                   <div>
                     <h4 class="mb-1">Competitive Programming Mentor</h4>
                     <h5 class="text-primary mb-2">Shohoj Coding</h5>
-                    <p class="text-muted mb-0">
-                      <i class="far fa-calendar-alt mr-2"></i>September 2024 -
-                      December 2025
+                    <p class="text-muted mb-0 exp-meta">
+                      <span><i class="far fa-calendar-alt mr-2"></i>September 2024 – December 2025</span>
+                      <span><i class="fas fa-globe mr-2"></i>Online</span>
                     </p>
                   </div>
                   <a
@@ -662,29 +679,15 @@
     </div>
 
     <!-- Footer -->
-    <footer class="fixed-bottom">
-      <div class="container mt-0">
-        © Copyright 2026 Nishi Kanta Paul. Powered by
-        <a
-          href="https://jekyllrb.com/"
-          target="_blank"
-          rel="noopener noreferrer"
-          >Jekyll</a
-        >
-        with
-        <a
-          href="https://github.com/alshedivat/al-folio"
-          target="_blank"
-          rel="noopener noreferrer"
-          >al-folio</a
-        >
-        theme. Hosted by
-        <a
-          href="https://pages.github.com/"
-          target="_blank"
-          rel="noopener noreferrer"
-          >GitHub Pages</a
-        >.
+    <footer class="site-footer">
+      <div class="container site-footer-inner">
+        <p>&copy; 2026 Nishi Kanta Paul &middot; Built with <a href="https://github.com/alshedivat/al-folio" target="_blank" rel="noopener noreferrer">al-folio</a>, hosted on <a href="https://pages.github.com/" target="_blank" rel="noopener noreferrer">GitHub Pages</a></p>
+        <ul class="site-footer-links">
+          <li><a href="mailto:nishikantapaul108@gmail.com" title="Email" aria-label="Email"><i class="fas fa-envelope"></i></a></li>
+          <li><a href="https://scholar.google.com/citations?user=tn-UPUAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a></li>
+          <li><a href="https://github.com/Nishi-Kanta-Paul" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a></li>
+          <li><a href="https://www.linkedin.com/in/paul72/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+        </ul>
       </div>
     </footer>
 

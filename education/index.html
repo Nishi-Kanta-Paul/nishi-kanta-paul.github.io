@@ -25,8 +25,9 @@
     integrity="sha256-mUZM63G8m73Mcidfrv5E+Y61y7a12O5mW4ezU3bxqW4=" crossorigin="anonymous" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.1/css/academicons.min.css"
     integrity="sha256-i1+4qU2G2860dGGIOJscdC30s9beBXjFfzjWLjBRsBg=" crossorigin="anonymous" />
-  <link rel="stylesheet" type="text/css"
-    href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" />
 
   <!-- Code Syntax Highlighting -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jwarby/jekyll-pygments-themes@master/github.css" media="none"
@@ -34,11 +35,14 @@
 
   <!-- Styles -->
 
-  <link rel="shortcut icon"
-    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚛️</text></svg>" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon-48.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png" />
+    <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
 
   <link rel="stylesheet" href="/assets/css/main.css" />
-  <link rel="canonical" href="https://Nishi Kantapaul.github.io/blog/" />
+  <link rel="canonical" href="https://nishi-kanta-paul.github.io/education/" />
 
   <!-- Dark Mode -->
 
@@ -47,7 +51,8 @@
 
   <script src="/assets/js/theme.js"></script>
   <script src="/assets/js/dark_mode.js"></script>
-</head>
+    <link rel="stylesheet" href="/assets/css/site.css" />
+  </head>
 
 <!-- Body -->
 
@@ -57,9 +62,7 @@
     <!--Navbar-->
     <nav class="navbar navbar-light navbar-expand-sm fixed-top">
       <div class="container">
-        <a class="navbar-brand title font-weight-lighter" href="/">
-          <span class="font-weight-bold">Nishi Kanta</span> Paul
-        </a>
+        <a class="navbar-brand brand" href="/">Nishi Kanta Paul</a>
         <!-- Navbar Toggle -->
         <button
           class="navbar-toggler collapsed ml-auto"
@@ -122,51 +125,97 @@
 
       </div>
     </nav>
+    </header>
     <!--End Navbar-->
 
     <!--Content-->
-    <div class="container mt-5">
-      <h1>Education</h1>
-      <div class="mb-4">
-        <h3>Ahsanullah University of Science and Technology</h3>
-        <div>Bachelor of Science (B.Sc.)</div>
-        <div>
-          Computer Science and Engineering <a href="/assets/pdf/BSC-Certificate.pdf">[Certificate]</a>
-        </div>
-        <div>Duration: 2020 – 2024</div>
-        <div>
-          CGPA: 3.749/4.00 (Ranked 7th out of 100) <a href="/assets/pdf/BSC-Transcript.pdf">[Transcript]</a>
-        </div>
+    <div class="container">
+      <header class="page-header">
+        <p class="page-eyebrow">Education</p>
+        <h1 class="page-title">Academic background</h1>
+        <p class="page-lead">
+          B.Sc. in Computer Science and Engineering from Ahsanullah University of Science and Technology,
+          ranked 7th of 100 in the graduating class.
+        </p>
+      </header>
 
-        <h3 class="mt-4">Sylhet Government College</h3>
-        <div>
-          Higher Secondary Certificate (HSC) 
-        </div>
-        <div>Duration: 2017 – 2019</div>
-        <div>GPA: 5.00/5.00 scale</div>
+      <div class="edu-list">
+        <article class="edu-card">
+          <span class="edu-icon" aria-hidden="true"><i class="fas fa-university"></i></span>
+          <div class="edu-body">
+            <div class="edu-head">
+              <h2 class="edu-school">Ahsanullah University of Science and Technology</h2>
+              <span class="edu-years">2020 &ndash; 2024</span>
+            </div>
+            <p class="edu-degree">Bachelor of Science (B.Sc.) in Computer Science and Engineering</p>
+            <div class="edu-meta">
+              <span class="meta-pill"><b>CGPA</b> 3.749 / 4.00</span>
+              <span class="meta-pill"><b>Class rank</b> 7th of 100</span>
+            </div>
+            <div class="edu-links">
+              <a class="np-btn np-btn-ghost np-btn-sm" href="/assets/pdf/BSC-Certificate.pdf" target="_blank" rel="noopener"><i class="fas fa-graduation-cap" aria-hidden="true"></i>Certificate</a>
+              <a class="np-btn np-btn-ghost np-btn-sm" href="/assets/pdf/BSC-Transcript.pdf" target="_blank" rel="noopener"><i class="far fa-file-alt" aria-hidden="true"></i>Transcript</a>
+            </div>
+          </div>
+        </article>
 
-        <h3 class="mt-4">Boiragi Bazar High School</h3>
-        <div>
-          Secondary School Certificate (SSC) 
-        </div>
-        <div>Duration: 2014 – 2016</div>
-        <div>GPA: 4.67/5.00 scale</div>
+        <article class="edu-card">
+          <span class="edu-icon" aria-hidden="true"><i class="fas fa-school"></i></span>
+          <div class="edu-body">
+            <div class="edu-head">
+              <h2 class="edu-school">Sylhet Government College</h2>
+              <span class="edu-years">2017 &ndash; 2019</span>
+            </div>
+            <p class="edu-degree">Higher Secondary Certificate (HSC)</p>
+            <div class="edu-meta">
+              <span class="meta-pill"><b>GPA</b> 5.00 / 5.00</span>
+            </div>
+          </div>
+        </article>
 
-        <h3 class="mt-4">Scholarships & Academic Honors</h3>
-        <div>🏆 Scholarship for Outstanding Academic Performance – Fall 2020 <strong>(CGPA: 3.98, Batch Position: 1st)</strong></div>
-        <div>🏆 Khondakar Ahmed Muktadir and Mosammat Khodeza Begum Scholarship – Fall 2022</div>
+        <article class="edu-card">
+          <span class="edu-icon" aria-hidden="true"><i class="fas fa-book"></i></span>
+          <div class="edu-body">
+            <div class="edu-head">
+              <h2 class="edu-school">Boiragi Bazar High School</h2>
+              <span class="edu-years">2014 &ndash; 2016</span>
+            </div>
+            <p class="edu-degree">Secondary School Certificate (SSC)</p>
+            <div class="edu-meta">
+              <span class="meta-pill"><b>GPA</b> 4.67 / 5.00</span>
+            </div>
+          </div>
+        </article>
       </div>
+
+      <h2 class="section-title">Scholarships &amp; academic honors</h2>
+      <ul class="honor-list mb-5">
+        <li>
+          <i class="fas fa-award" aria-hidden="true"></i>
+          <span>Scholarship for Outstanding Academic Performance &ndash; Fall 2020 <b>(CGPA: 3.98, Batch Position: 1st)</b></span>
+          <a class="np-btn np-btn-ghost np-btn-sm honor-link" href="https://www.aust.edu/notice/881" target="_blank" rel="noopener"
+             title="AUST notice for the Scholarship for Outstanding Academic Performance"><i class="fas fa-external-link-alt" aria-hidden="true"></i>AUST notice</a>
+        </li>
+        <li>
+          <i class="fas fa-award" aria-hidden="true"></i>
+          <span>Khondakar Ahmed Muktadir and Mosammat Khodeza Begum Scholarship &ndash; Fall 2022</span>
+          <a class="np-btn np-btn-ghost np-btn-sm honor-link" href="https://aust.edu/news/2174" target="_blank" rel="noopener"
+             title="AUST news item on the Khondakar Ahmed Muktadir and Mosammat Khodeza Begum Scholarship"><i class="fas fa-external-link-alt" aria-hidden="true"></i>AUST news</a>
+        </li>
+      </ul>
     </div>
 
     <!--End Content-->
     <!-- Footer -->
-    <footer class="fixed-bottom">
-      <div class="container mt-0">
-        &copy; Copyright 2025 Nishi Kanta Paul. Powered by
-        <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with
-        <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
-        Hosted by
-        <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
+    <footer class="site-footer">
+      <div class="container site-footer-inner">
+        <p>&copy; 2026 Nishi Kanta Paul &middot; Built with <a href="https://github.com/alshedivat/al-folio" target="_blank" rel="noopener noreferrer">al-folio</a>, hosted on <a href="https://pages.github.com/" target="_blank" rel="noopener noreferrer">GitHub Pages</a></p>
+        <ul class="site-footer-links">
+          <li><a href="mailto:nishikantapaul108@gmail.com" title="Email" aria-label="Email"><i class="fas fa-envelope"></i></a></li>
+          <li><a href="https://scholar.google.com/citations?user=tn-UPUAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a></li>
+          <li><a href="https://github.com/Nishi-Kanta-Paul" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a></li>
+          <li><a href="https://www.linkedin.com/in/paul72/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+        </ul>
       </div>
     </footer>
 

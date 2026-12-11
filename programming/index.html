@@ -50,11 +50,9 @@
       integrity="sha256-i1+4qU2G2860dGGIOJscdC30s9beBXjFfzjWLjBRsBg="
       crossorigin="anonymous"
     />
-    <link
-      rel="stylesheet"
-      type="text/css"
-      href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons"
-    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" />
 
     <!-- Code Syntax Highlighting -->
     <link
@@ -66,13 +64,14 @@
 
     <!-- Styles -->
 
-    <link
-      rel="shortcut icon"
-      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚛️</text></svg>"
-    />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon-48.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png" />
+    <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
 
     <link rel="stylesheet" href="/assets/css/main.css" />
-    <link rel="canonical" href="https://Nishi-Kanta-Paul.github.io/programming/" />
+    <link rel="canonical" href="https://nishi-kanta-paul.github.io/programming/" />
 
     <!-- Dark Mode -->
 
@@ -85,6 +84,7 @@
 
     <script src="/assets/js/theme.js"></script>
     <script src="/assets/js/dark_mode.js"></script>
+    <link rel="stylesheet" href="/assets/css/site.css" />
   </head>
 
   <!-- Body -->
@@ -95,11 +95,7 @@
       <!-- Nav Bar -->
       <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top">
         <div class="container">
-          <a
-            class="navbar-brand title font-weight-lighter"
-            href="https://Nishi-Kanta-Paul.github.io/"
-            ><span class="font-weight-bold">Nishi Kanta</span> Paul</a
-          >
+          <a class="navbar-brand brand" href="/">Nishi Kanta Paul</a>
           <!-- Navbar Toggle -->
           <button
             class="navbar-toggler collapsed ml-auto"
@@ -165,220 +161,135 @@
     </header>
 
     <!-- Content -->
-    <div class="container mt-5">
+    <div class="container">
       <div class="post">
-        <header class="post-header"></header>
+        <header class="page-header">
+          <p class="page-eyebrow">Programming</p>
+          <h1 class="page-title">Competitive programming</h1>
+          <p class="page-lead">
+            1700+ problems solved across online judges, ICPC Asia Dhaka Regional 2023, and problem setting
+            and judging for university programming contests.
+          </p>
+        </header>
 
         <article>
-          <div class="projects">
-            <!-- Competitive Programming Profiles -->
-            <h2 class="post-title mb-3">Competitive Programming Profiles</h2>
-            <p class="lead">
-              <strong>Profiles:</strong>
-              <a href="https://codeforces.com/profile/Paul72" target="_blank"
-                >Codeforces</a
-              >
-              |
-              <a href="https://www.codechef.com/users/Paul72" target="_blank"
-                >CodeChef</a
-              >
-              |
-              <a href="https://leetcode.com/Paul72/" target="_blank"
-                >LeetCode</a
-              >
-              | <a href="https://toph.co/u/Paul72" target="_blank">Toph</a> |
-              <a
-                href="https://www.stopstalk.com/user/profile/Paul72"
-                target="_blank"
-                >StopStalk</a
-              >
-            </p>
+          <!-- Profiles -->
+          <h2 class="section-title">Online judge profiles</h2>
+          <ul class="cp-grid">
+            <li>
+              <a class="cp-card" href="https://codeforces.com/profile/Paul72" target="_blank" rel="noopener">
+                <span class="cp-platform">Codeforces <i class="fas fa-external-link-alt" aria-hidden="true"></i></span>
+                <span class="cp-value">1421</span>
+                <span class="cp-label">Max rating &middot; 1000+ solved</span>
+              </a>
+            </li>
+            <li>
+              <a class="cp-card" href="https://www.codechef.com/users/Paul72" target="_blank" rel="noopener">
+                <span class="cp-platform">CodeChef <i class="fas fa-external-link-alt" aria-hidden="true"></i></span>
+                <span class="cp-value">1570</span>
+                <span class="cp-label">Max rating &middot; 100+ solved</span>
+              </a>
+            </li>
+            <li>
+              <a class="cp-card" href="https://leetcode.com/Paul72/" target="_blank" rel="noopener">
+                <span class="cp-platform">LeetCode <i class="fas fa-external-link-alt" aria-hidden="true"></i></span>
+                <span class="cp-value">500+</span>
+                <span class="cp-label">Problems solved</span>
+              </a>
+            </li>
+            <li>
+              <a class="cp-card" href="https://toph.co/u/Paul72" target="_blank" rel="noopener">
+                <span class="cp-platform">Toph <i class="fas fa-external-link-alt" aria-hidden="true"></i></span>
+                <span class="cp-value">250+</span>
+                <span class="cp-label">Problems solved</span>
+              </a>
+            </li>
+            <li>
+              <a class="cp-card" href="https://www.stopstalk.com/user/profile/Paul72" target="_blank" rel="noopener">
+                <span class="cp-platform">StopStalk <i class="fas fa-external-link-alt" aria-hidden="true"></i></span>
+                <span class="cp-value">1700+</span>
+                <span class="cp-label">Solved across platforms</span>
+              </a>
+            </li>
+          </ul>
 
-            <ul class="mb-5">
-              <li>
-                <strong>Codeforces:</strong> Max Rating - 1421, Solved 1000+
-                problems
-              </li>
-              <li>
-                <strong>CodeChef:</strong> Max Rating – 1570, Solved 100+
-                problems
-              </li>
-              <li><strong>LeetCode:</strong> Solved 500+ problems</li>
-              <li><strong>Toph:</strong> Solved 250+ problems</li>
-              <li>
-                <strong>StopStalk:</strong> Solved 1700+ problems across
-                platforms
-              </li>
-            </ul>
-
-            <!-- Programming Achievements -->
-            <h2 class="post-title mb-3">Programming Achievements</h2>
-            <div class="table-responsive wow fadeInUp" data-wow-delay="0.2s">
-              <table class="table table-hover table-bordered">
-                <thead style="background-color: #b8bdc2ce">
-                  <tr>
-                    <th scope="col">Title</th>
-                    <th scope="col">Team Name</th>
-                    <th scope="col">Rank</th>
-                    <th scope="col">View Standing</th>
-                  </tr>
-                </thead>
-                <tbody class="bg-light" style="color: black">
-                  <tr>
-                    <td>ICPC Asia Dhaka Regional 2023</td>
-                    <td>AUST_Tactless</td>
-                    <td>116<sup>th</sup></td>
-                    <td>
-                      <a
-                        href="https://bapsoj.org/contests/icpc-dhaka-regional-site-2023/standings"
-                        target="_blank"
-                        >View</a
-                      >
-                    </td>
-                  </tr>
-                  <tr>
-                    <td>Intra AUST 2022</td>
-                    <td>AUST_Durnibar</td>
-                    <td>1<sup>st</sup></td>
-                    <td>
-                      <a
-                        href="https://toph.co/contests/training/9vlanvf/standings"
-                        target="_blank"
-                        >View</a
-                      >
-                    </td>
-                  </tr>
-                  <tr>
-                    <td>Intra AUST Fall 2021</td>
-                    <td>AUST_Durnibar</td>
-                    <td>2<sup>nd</sup></td>
-                    <td>
-                      <a
-                        href="https://toph.co/contests/training/wph37wb/standings"
-                        target="_blank"
-                        >View</a
-                      >
-                    </td>
-                  </tr>
-                  <tr>
-                    <td>CodeCombat 1.0</td>
-                    <td>AUST_Durnibar</td>
-                    <td>6<sup>th</sup></td>
-                    <td>
-                      <a
-                        href="https://toph.co/contests/training/g2jtqtr/standings"
-                        target="_blank"
-                        >View</a
-                      >
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-
-            <!-- Problem Setter & Judge Section -->
-            <h2 class="post-title mb-3 mt-5" style="margin-left: 0">
-              Competitive Programming – Problem Setter & Judge
-            </h2>
-            <ul class="list-group mb-2">
-              <li
-                class="list-group-item d-flex justify-content-between align-items-start py-1"
-              >
-                <div class="ml-1">
-                  <h6 class="mb-1 font-weight-bold">
-                    AUST CSE Carnival 4.0 Programming Contest - Preliminary
-                    (Senior 2)
-                  </h6>
-                </div>
-                <a
-                  href="https://toph.co/contests/training/ubzwydz"
-                  target="_blank"
-                  class="view-link"
-                  >View</a
-                >
-              </li>
-              <li
-                class="list-group-item d-flex justify-content-between align-items-start py-1"
-              >
-                <div class="ml-1">
-                  <h6 class="mb-1 font-weight-bold">
-                    AUST ACM Lab 2 Selection Contest (Spring 2023)
-                  </h6>
-                </div>
-                <a
-                  href="https://toph.co/contests/training/rfbblek"
-                  target="_blank"
-                  class="view-link"
-                  >View</a
-                >
-              </li>
-              <li
-                class="list-group-item d-flex justify-content-between align-items-start py-1"
-              >
-                <div class="ml-1">
-                  <h6 class="mb-1 font-weight-bold">
-                    CEFALO AUST CSE Carnival 2.0 Programming Contest -
-                    Preliminary (Senior)
-                  </h6>
-                </div>
-                <a
-                  href="https://toph.co/contests/training/9l2hmzp"
-                  target="_blank"
-                  class="view-link"
-                  >View</a
-                >
-              </li>
-              <li
-                class="list-group-item d-flex justify-content-between align-items-start py-1"
-              >
-                <div class="ml-1">
-                  <h6 class="mb-1 font-weight-bold">
-                    CEFALO Intra AUST Fall 2025
-                  </h6>
-                </div>
-                <a
-                  href="https://toph.co/c/cefalo-intra-aust-fall-2025"
-                  target="_blank"
-                  class="view-link"
-                  >View</a
-                >
-              </li>
-            </ul>
+          <!-- Achievements -->
+          <h2 class="section-title">Contest results</h2>
+          <div class="np-table-wrap">
+            <table class="np-table">
+              <thead>
+                <tr>
+                  <th scope="col">Contest</th>
+                  <th scope="col">Team</th>
+                  <th scope="col">Rank</th>
+                  <th scope="col">Standings</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>ICPC Asia Dhaka Regional 2023</td>
+                  <td>AUST_Tactless</td>
+                  <td><span class="rank-pill">116<sup>th</sup></span></td>
+                  <td><a href="https://bapsoj.org/contests/icpc-dhaka-regional-site-2023/standings" target="_blank" rel="noopener">View</a></td>
+                </tr>
+                <tr>
+                  <td>Intra AUST 2022</td>
+                  <td>AUST_Durnibar</td>
+                  <td><span class="rank-pill top">1<sup>st</sup></span></td>
+                  <td><a href="https://toph.co/contests/training/9vlanvf/standings" target="_blank" rel="noopener">View</a></td>
+                </tr>
+                <tr>
+                  <td>Intra AUST Fall 2021</td>
+                  <td>AUST_Durnibar</td>
+                  <td><span class="rank-pill top">2<sup>nd</sup></span></td>
+                  <td><a href="https://toph.co/contests/training/wph37wb/standings" target="_blank" rel="noopener">View</a></td>
+                </tr>
+                <tr>
+                  <td>CodeCombat 1.0</td>
+                  <td>AUST_Durnibar</td>
+                  <td><span class="rank-pill">6<sup>th</sup></span></td>
+                  <td><a href="https://toph.co/contests/training/g2jtqtr/standings" target="_blank" rel="noopener">View</a></td>
+                </tr>
+              </tbody>
+            </table>
           </div>
+
+          <!-- Problem Setter & Judge -->
+          <h2 class="section-title">Problem setter &amp; judge</h2>
+          <ul class="link-list mb-5">
+            <li>
+              <span class="ll-title">AUST CSE Carnival 4.0 Programming Contest &ndash; Preliminary (Senior 2)</span>
+              <a class="ll-link" href="https://toph.co/contests/training/ubzwydz" target="_blank" rel="noopener">View</a>
+            </li>
+            <li>
+              <span class="ll-title">AUST ACM Lab 2 Selection Contest (Spring 2023)</span>
+              <a class="ll-link" href="https://toph.co/contests/training/rfbblek" target="_blank" rel="noopener">View</a>
+            </li>
+            <li>
+              <span class="ll-title">CEFALO AUST CSE Carnival 2.0 Programming Contest &ndash; Preliminary (Senior)</span>
+              <a class="ll-link" href="https://toph.co/contests/training/9l2hmzp" target="_blank" rel="noopener">View</a>
+            </li>
+            <li>
+              <span class="ll-title">CEFALO Intra AUST Fall 2025</span>
+              <a class="ll-link" href="https://toph.co/c/cefalo-intra-aust-fall-2025" target="_blank" rel="noopener">View</a>
+            </li>
+          </ul>
         </article>
       </div>
     </div>
     <!-- End Content -->
 
-    <!-- MDB Animation Support -->
-    <script>
-      new WOW().init();
-    </script>
 
     <!-- Footer -->
-    <footer class="fixed-bottom">
-      <div class="container mt-0">
-        © Copyright 2025 Nishi Kanta Paul. Powered by
-        <a
-          href="https://jekyllrb.com/"
-          target="_blank"
-          rel="noopener noreferrer"
-          >Jekyll</a
-        >
-        with
-        <a
-          href="https://github.com/alshedivat/al-folio"
-          target="_blank"
-          rel="noopener noreferrer"
-          >al-folio</a
-        >
-        theme. Hosted by
-        <a
-          href="https://pages.github.com/"
-          target="_blank"
-          rel="noopener noreferrer"
-          >GitHub Pages</a
-        >.
+    <footer class="site-footer">
+      <div class="container site-footer-inner">
+        <p>&copy; 2026 Nishi Kanta Paul &middot; Built with <a href="https://github.com/alshedivat/al-folio" target="_blank" rel="noopener noreferrer">al-folio</a>, hosted on <a href="https://pages.github.com/" target="_blank" rel="noopener noreferrer">GitHub Pages</a></p>
+        <ul class="site-footer-links">
+          <li><a href="mailto:nishikantapaul108@gmail.com" title="Email" aria-label="Email"><i class="fas fa-envelope"></i></a></li>
+          <li><a href="https://scholar.google.com/citations?user=tn-UPUAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a></li>
+          <li><a href="https://github.com/Nishi-Kanta-Paul" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a></li>
+          <li><a href="https://www.linkedin.com/in/paul72/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+        </ul>
       </div>
     </footer>
 

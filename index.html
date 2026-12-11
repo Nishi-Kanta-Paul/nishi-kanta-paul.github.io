@@ -11,12 +11,23 @@
       content="width=device-width, initial-scale=1, shrink-to-fit=no"
     />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <title>Nishi Kanta Paul</title>
+    <title>Nishi Kanta Paul | Medical AI Researcher</title>
     <meta name="author" content="Nishi Kanta Paul" />
     <meta
       name="description"
-      content="Nishi Kanta Paul - Software Engineer II & AI Researcher specializing in Computer Vision, Large Language Models, Medical Imaging, and Healthcare AI. Currently at Brain Station 23 PLC with published research in driver distraction detection."
+      content="Nishi Kanta Paul is a medical AI researcher developing efficient, explainable deep learning for medical imaging and biosignals. Founder &amp; Research Lead at NIMISHES Lab and Software Engineer II at Brain Station 23 PLC."
     />
+    <meta name="theme-color" content="#1d4ed8" />
+
+    <!-- Link previews (LinkedIn, Facebook, X, Slack) -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Nishi Kanta Paul" />
+    <meta property="og:title" content="Nishi Kanta Paul | Medical AI Researcher" />
+    <meta property="og:description" content="Efficient, explainable deep learning for medical imaging and biosignals. Founder &amp; Research Lead, NIMISHES Lab. 16 papers, 7 published or accepted." />
+    <meta property="og:url" content="https://nishi-kanta-paul.github.io/" />
+    <meta property="og:image" content="https://nishi-kanta-paul.github.io/assets/img/Profile_Pic.jpg" />
+    <meta property="og:image:alt" content="Portrait of Nishi Kanta Paul" />
+    <meta name="twitter:card" content="summary" />
     <meta
       name="keywords"
       content="Nishi Kanta Paul, AI researcher, computer vision, machine learning, large language models, medical imaging, healthcare AI, software engineer, brain station 23, frontend engineer, backend engineer, teaching experience"
@@ -49,11 +60,9 @@
       integrity="sha256-i1+4qU2G2860dGGIOJscdC30s9beBXjFfzjWLjBRsBg="
       crossorigin="anonymous"
     />
-    <link
-      rel="stylesheet"
-      type="text/css"
-      href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons"
-    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" />
 
     <!-- Code Syntax Highlighting -->
     <link
@@ -65,10 +74,11 @@
 
     <!-- Styles -->
 
-    <link
-      rel="shortcut icon"
-      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚛️</text></svg>"
-    />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon-48.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png" />
+    <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
 
     <link rel="stylesheet" href="/assets/css/main.css" />
     <link rel="stylesheet" href="/assets/css/paper-figures.css" />
@@ -114,9 +124,6 @@
         .selpub-item:hover { transform: none; }
       }
       .selpub-all { font-size: .85rem; font-weight: 600; }
-      /* Bootstrap's .text-dark pinned these to #343a40, which is unreadable in dark mode;
-         the companion `dark:text-white` is Tailwind syntax and has no effect here. */
-      .news-cell { color: var(--global-text-color); }
       .news-toggle { display: inline-flex; align-items: center; gap: .35rem; padding: 0; font-size: .85rem; font-weight: 600;
                      color: var(--global-theme-color); background: none; border: 0; cursor: pointer; }
       .news-toggle span { color: inherit; }
@@ -127,7 +134,7 @@
       @media (prefers-reduced-motion: reduce) { .news-toggle i { transition: none; } }
     </style>
 
-    <link rel="canonical" href="https://Nishi-Kanta-Paul.github.io/" />
+    <link rel="canonical" href="https://nishi-kanta-paul.github.io/" />
 
     <!-- Dark Mode -->
 
@@ -140,6 +147,7 @@
 
     <script src="/assets/js/theme.js"></script>
     <script src="/assets/js/dark_mode.js"></script>
+    <link rel="stylesheet" href="/assets/css/site.css" />
   </head>
 
   <!-- Body -->
@@ -149,29 +157,7 @@
       <!-- Nav Bar -->
       <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top">
         <div class="container">
-          <!-- Social Icons -->
-          <div class="navbar-brand social">
-            <a href="mailto:nishikantapaul108@gmail.com" title="email"
-              ><i class="fas fa-envelope"></i
-            ></a>
-            <a
-              href="https://github.com/Nishi-Kanta-Paul"
-              title="GitHub"
-              target="_blank"
-              rel="noopener noreferrer"
-              ><i class="fab fa-github"></i
-            ></a>
-            <a
-              href="https://www.linkedin.com/in/paul72/"
-              title="LinkedIn"
-              target="_blank"
-              rel="noopener noreferrer"
-              ><i class="fab fa-linkedin"></i
-            ></a>
-            <a href="/feed.xml" title="RSS Feed"
-              ><i class="fas fa-rss-square"></i
-            ></a>
-          </div>
+          <a class="navbar-brand brand" href="/">Nishi Kanta Paul</a>
 
           <!-- Navbar Toggle -->
           <button
@@ -238,307 +224,310 @@
     </header>
 
     <!-- Content -->
-    <div class="container mt-5">
-      <div class="row">
-        <!-- Sidebar -->
-        <div class="col-md-4 col-lg-3 mb-4">
-          <div class="card text-center p-3">
-            <img
-              src="/assets/img/Profile_Pic.jpg"
-              class="rounded-circle mx-auto mb-4"
-              style="
-                width: 160px;
-                height: 160px;
-                object-fit: cover;
-                border: 4px solid #eee;
-              "
-              alt="Profile Picture"
-            />
-            <h4 class="font-weight-bold mb-1">Nishi Kanta Paul</h4>
-            <div class="text-muted mb-2">
-              Software Engineer II @ Brain Station 23 PLC<br />AI, Computer
-              Vision, Large Language Model, Medical Imaging
+    <main>
+      <!-- Hero -->
+      <section class="hero" aria-labelledby="hero-name">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-text">
+              <p class="hero-eyebrow"><span class="dot" aria-hidden="true"></span>Open to research collaborations</p>
+              <h1 class="hero-name" id="hero-name">Nishi Kanta Paul</h1>
+              <p class="hero-role">Medical AI Researcher &middot; Software Engineer</p>
+              <p class="hero-lead">
+                I develop <b>efficient, explainable deep learning</b> for <b>medical imaging</b> and
+                <b>biosignals</b>, as Founder &amp; Research Lead of
+                <b>NIMISHES Lab</b>
+                and a Remote Research Assistant at <b>Washington State University</b>.
+              </p>
+              <div class="hero-cta">
+                <div class="hero-actions">
+                  <a class="np-btn np-btn-primary" href="/publication/"><i class="fas fa-book-open" aria-hidden="true"></i>View publications</a>
+                  <a class="np-btn np-btn-ghost" href="/cv/"><i class="far fa-file-alt" aria-hidden="true"></i>Curriculum vitae</a>
+                  <a class="np-btn np-btn-ghost" href="mailto:nishikantapaul108@gmail.com"><i class="far fa-envelope" aria-hidden="true"></i>Get in touch</a>
+                </div>
+                <nav class="hero-links" aria-label="Profiles">
+                  <a href="https://scholar.google.com/citations?user=tn-UPUAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar" aria-hidden="true"></i>Google Scholar</a>
+                  <a href="https://github.com/Nishi-Kanta-Paul" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>
+                  <a href="https://www.linkedin.com/in/paul72/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i>LinkedIn</a>
+                </nav>
+              </div>
             </div>
-            <div class="mb-2">
-              <i class="fas fa-map-marker-alt"></i> Dhaka, Bangladesh
-            </div>
-            <div class="mb-2">
-              <a href="mailto:nishikantapaul108@gmail.com"
-                ><i class="fas fa-envelope"></i> Email</a
-              >
-            </div>
-            <div class="mb-2">
-              <a href="https://www.linkedin.com/in/paul72/" target="_blank"
-                ><i class="fab fa-linkedin"></i> LinkedIn</a
-              >
-            </div>
-            <div class="mb-2">
-              <a href="https://github.com/Nishi-Kanta-Paul" target="_blank"
-                ><i class="fab fa-github"></i> Github</a
-              >
-            </div>
-            <div class="mb-2">
-              <a
-                href="https://scholar.google.com/citations?user=tn-UPUAAAAAJ&hl=en"
-                target="_blank"
-                ><i class="ai ai-google-scholar"></i> Google Scholar</a
-              >
-            </div>
-            <!--
-            <div class="mb-2">
-              <a href="https://twitter.com/" target="_blank"
-                ><i class="fab fa-twitter"></i> Twitter</a
-              >
-            </div> -->
+            <figure class="hero-photo">
+              <span class="hero-photo-ring"><img src="/assets/img/Profile_Pic.jpg" width="236" height="236" alt="Portrait of Nishi Kanta Paul" /></span>
+              <figcaption><i class="fas fa-map-marker-alt" aria-hidden="true"></i>Dhaka, Bangladesh</figcaption>
+            </figure>
           </div>
         </div>
-        <!-- Main Content -->
-        <div class="col-md-8 col-lg-9">
-          <h3>Greetings!</h3>
-          <p>
-            I’m <b>Nishi Kanta Paul</b>, a medical AI researcher developing
-            <b>efficient, explainable deep learning</b> for
-            <b>medical imaging</b> and <b>biosignals</b>. I am the
-            <b>Founder &amp; Research Lead</b> of
-            <a href="https://nimishes-lab.vercel.app/" target="_blank"
-              ><b>NIMISHES Lab</b></a
-            >
-            and a
-            <b>Remote Research Assistant at Washington State University</b>
-            under Prof. Asma Jodeiri Akbarfam.
-          </p>
-          <p>
-            My research spans EEG sleep staging, EEG&ndash;fMRI decoding,
-            wearable signal modelling for Parkinson’s disease, diabetic
-            retinopathy grading, chest X-ray grounding and anonymization, and
-            explainable forensic AI.
-          </p>
-          <p>
-            I have <b>16 papers</b>: <b>7 published or accepted</b> (IEEE
-            BECITHCON 2026, iCONEECT 2026, the MaCVi and FABRIC workshops at
-            WACV 2027, the NeuroAI workshop at AAAI 2027, IEEE iCACCESS 2024),
-            <b>7 under review</b> (IPMI 2027, MIDL 2027, IEEE ISBI 2027, and an
-            AAAI 2027 workshop), and <b>2 in preparation</b> (MICCAI 2027, IEEE Access).
-          </p>
-          <p>
-            I also work as a Software Engineer II at Brain Station 23 PLC and an
-            Adjunct Lecturer in the Department of AI &amp; Data Science at
-            <a href="https://www.isu.ac.bd/faculty/5/10/4657/Nishi%20Kanta%20Paul" target="_blank"
-              >International Standard University</a
-            >, and graduated
-            from Ahsanullah University of Science and Technology (Top 7 in
-            class).
-          </p>
-          <p>
-            <b>Open to research collaborations:</b>
-            nishikantapaul108@gmail.com
-          </p>
+      </section>
 
-          <!-- News Section -->
-          <h4 class="mt-5">
-            Recent News <span role="img" aria-label="lightning">⚡</span>
-          </h4>
-          <div class="table-responsive news">
-            <table class="table table-sm table-borderless mb-1">
-              <tbody>
-              <tr>
-                <th scope="row" class="news-cell">
-                  December 2026
-                </th>
-                <td class="news-cell">
-                  <b>NeuroState</b> accepted at the <b>NeuroAI Workshop</b>,
-                  <b>AAAI 2027</b>.
-                </td>
-              </tr>
-              <tr>
-                <th scope="row" class="news-cell">
-                  September 2026
-                </th>
-                <td class="news-cell">
-                  Promoted to <b>Software Engineer II</b> at
-                  <b>Brain Station 23 PLC</b>.
-                </td>
-              </tr>
-              <tr>
-                <th scope="row" class="news-cell">
-                  September 2026
-                </th>
-                <td class="news-cell">
-                  Promoted to <b>Research Assistant</b> at
-                  <b>Elite Research Lab</b>.
-                </td>
-              </tr>
-              </tbody>
-              <tbody id="news-more" hidden>
-              <tr>
-                <th scope="row" class="news-cell">
-                  June 2026
-                </th>
-                <td class="news-cell">
-                  Joined <b>Washington State University</b> as a
-                  <b>Remote Research Assistant</b> on <b>Anomaly-Aware ForensiBlock</b>,
-                  supervised by Prof. Asma Jodeiri Akbarfam.
-                </td>
-              </tr>
-              <tr>
-                <th scope="row" class="news-cell">
-                  April 2026
-                </th>
-                <td class="news-cell">
-                  Founded
-                  <a href="https://nimishes-lab.vercel.app/" target="_blank"
-                    ><b>NIMISHES Lab</b></a
-                  >
-                  — an independent research lab advancing AI-driven
-                  medical imaging and intelligent healthcare systems.
-                </td>
-              </tr>
-              <tr>
-                <th scope="row" class="news-cell">
-                  March 2026
-                </th>
-                <td class="news-cell">
-                  Joined <b>Elite Research Lab</b> as a
-                  <b>Junior Research Assistant</b>.
-                </td>
-              </tr>
-              <tr>
-                <th scope="row" class="news-cell">
-                  January 2026
-                </th>
-                <td class="news-cell">
-                  Started as
-                  <b>Adjunct Lecturer</b> in the
-                  <b>Department of AI &amp; Data Science</b> at
-                  <b>International Standard University</b>.
-                </td>
-              </tr>
-              <tr>
-                <th scope="row" class="news-cell">
-                  December 2025
-                </th>
-                <td class="news-cell">
-                  Joined <b>Elite Research Lab</b> as a
-                  <b>Research Intern</b> for the
-                  <b>MedVQA-X (Medical Multimodal AI)</b> project.
-                </td>
-              </tr>
-              <tr>
-                <th scope="row" class="news-cell">
-                  June 28, 2025
-                </th>
-                <td class="news-cell">
-                  Completed
-                  <a
-                    href="https://github.com/Nishi-Kanta-Paul/NeuroSight-AI-Powered-Brain-Tumor-Detection"
-                    target="_blank"
-                    ><b>NeuroSight: AI-Powered Brain Tumor Detection</b></a
-                  >.
-                </td>
-              </tr>
-              <tr>
-                <th scope="row" class="news-cell">
-                  May 18, 2025
-                </th>
-                <td class="news-cell">
-                  Joined
-                  <a href="https://brainstation-23.com/" target="_blank"
-                    ><b>Brain Station 23 PLC</b></a
-                  >
-                  as a Software Engineer-I.
-                </td>
-              </tr>
-              </tbody>
-            </table>
-          </div>
-          <button type="button" class="news-toggle" id="news-toggle" aria-expanded="false" aria-controls="news-more">
-            <span>More</span> <i class="fas fa-chevron-down" aria-hidden="true"></i>
-          </button>
-          <script>
-            (function () {
-              var toggle = document.getElementById("news-toggle");
-              var more = document.getElementById("news-more");
-              var label = toggle.querySelector("span");
-              toggle.addEventListener("click", function () {
-                var opening = more.hidden;
-                more.hidden = !opening;
-                toggle.setAttribute("aria-expanded", String(opening));
-                label.textContent = opening ? "Less" : "More";
-              });
-            })();
-          </script>
+      <div class="container home-body">
+        <div class="row">
+          <div class="col-lg-8">
+            <!-- About -->
+            <section class="home-section about" aria-labelledby="about-title">
+              <h2 class="section-title" id="about-title">About</h2>
+              <p>
+                At <b>NIMISHES Lab</b>,
+                the independent lab I founded in 2026, I lead research on AI-driven medical imaging and
+                intelligent healthcare systems. I am also a <b>Remote Research Assistant at Washington State
+                University</b>, working on Anomaly-Aware ForensiBlock under Prof. Asma Jodeiri Akbarfam.
+              </p>
+              <p>
+                My research spans EEG sleep staging, EEG&ndash;fMRI decoding, wearable signal modelling for
+                Parkinson&rsquo;s disease, diabetic retinopathy grading, chest X-ray grounding and anonymization,
+                and explainable forensic AI.
+              </p>
+              <p>
+                I also work as a <b>Software Engineer II at Brain Station 23 PLC</b> and an Adjunct Lecturer in the
+                Department of AI &amp; Data Science at
+                International Standard University,
+                and graduated from Ahsanullah University of Science and Technology (Top 7 in class).
+              </p>
 
-          <!-- Selected Publications -->
-          <h4 class="mt-5">
-            Selected Publications <span role="img" aria-label="page">📄</span>
-          </h4>
-          <div class="selpub">
-            <div class="selpub-item has-fig">
-              <div class="pub-body">
-                <span class="selpub-badge sb-acc">Accepted</span>
-                <a class="selpub-title" href="https://arxiv.org/abs/2610.40900" target="_blank" rel="noopener">AquaProbe: Efficient Adaptation of Frozen Vision Models for Underwater Images</a>
-                <p class="selpub-venue"><em>MaCVi Workshop, IEEE/CVF WACV</em>, 2027</p>
-                <p class="selpub-result"><b>70.1 mIoU</b> with proportional LoRA rank allocation, <b>1.9 points above</b> uniform allocation at the same <b>0.59M</b> adapter-parameter budget.</p>
-                <p class="selpub-links"><span>[<a href="https://arxiv.org/abs/2610.40900" target="_blank" rel="noopener">Paper</a>]</span> <span>[<a href="https://github.com/Shihabul-Shuvo/Aquaprobe" target="_blank" rel="noopener">Code</a>]</span> <span>[<a href="https://nishi-kanta-paul.github.io/papers/aquaprobe/" target="_blank" rel="noopener">Project Page</a>]</span> <span>[<a href="https://nishi-kanta-paul.github.io/papers/aquaprobe/static/pdf/aquaprobe_poster.pdf" target="_blank" rel="noopener">Poster</a>]</span> <span>[<a href="https://nishi-kanta-paul.github.io/papers/aquaprobe/static/pdf/aquaprobe_slides.pdf" target="_blank" rel="noopener">Slides</a>]</span></p>
+              <ul class="stats" aria-label="Research output">
+                <li class="stat">
+                  <span class="stat-num">16</span>
+                  <span class="stat-label">Research papers</span>
+                  <span class="stat-sub">Medical imaging, biosignals and trustworthy AI</span>
+                </li>
+                <li class="stat">
+                  <span class="stat-num">7</span>
+                  <span class="stat-label">Published or accepted</span>
+                  <span class="stat-sub">IEEE BECITHCON, iCONEECT, IEEE iCACCESS, and WACV and AAAI workshops</span>
+                </li>
+                <li class="stat">
+                  <span class="stat-num">7</span>
+                  <span class="stat-label">Under review</span>
+                  <span class="stat-sub">IPMI, MIDL, IEEE ISBI and an AAAI workshop</span>
+                </li>
+                <li class="stat">
+                  <span class="stat-num">2</span>
+                  <span class="stat-label">In preparation</span>
+                  <span class="stat-sub">MICCAI and IEEE Access</span>
+                </li>
+              </ul>
+            </section>
+
+            <!-- News -->
+            <section class="home-section" aria-labelledby="news-title">
+              <h2 class="section-title" id="news-title">Recent News</h2>
+              <ol class="news-list">
+                <li class="news-item">
+                  <span class="news-date">December 2026</span>
+                  <p class="news-text"><b>NeuroState</b> accepted at the <b>NeuroAI Workshop</b>, <b>AAAI 2027</b>.</p>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">September 2026</span>
+                  <p class="news-text">Promoted to <b>Software Engineer II</b> at <b>Brain Station 23 PLC</b>.</p>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">September 2026</span>
+                  <p class="news-text">Promoted to <b>Research Assistant</b> at <b>Elite Research Lab</b>.</p>
+                </li>
+              </ol>
+              <ol class="news-list" id="news-more" hidden>
+                <li class="news-item">
+                  <span class="news-date">June 2026</span>
+                  <p class="news-text">
+                    Joined <b>Washington State University</b> as a <b>Remote Research Assistant</b> on
+                    <b>Anomaly-Aware ForensiBlock</b>, supervised by Prof. Asma Jodeiri Akbarfam.
+                  </p>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">April 2026</span>
+                  <p class="news-text">
+                    Founded <b>NIMISHES Lab</b>
+                    &mdash; an independent research lab advancing AI-driven medical imaging and intelligent
+                    healthcare systems.
+                  </p>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">March 2026</span>
+                  <p class="news-text">Joined <b>Elite Research Lab</b> as a <b>Junior Research Assistant</b>.</p>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">January 2026</span>
+                  <p class="news-text">
+                    Started as <b>Adjunct Lecturer</b> in the <b>Department of AI &amp; Data Science</b> at
+                    <b>International Standard University</b>.
+                  </p>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">December 2025</span>
+                  <p class="news-text">
+                    Joined <b>Elite Research Lab</b> as a <b>Research Intern</b> for the
+                    <b>MedVQA-X (Medical Multimodal AI)</b> project.
+                  </p>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">June 28, 2025</span>
+                  <p class="news-text">
+                    Completed <b>NeuroSight: AI-Powered Brain Tumor Detection</b>.
+                    <a class="ext-link" href="https://github.com/Nishi-Kanta-Paul/NeuroSight-AI-Powered-Brain-Tumor-Detection" target="_blank" rel="noopener">GitHub <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+                  </p>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">May 18, 2025</span>
+                  <p class="news-text">
+                    Joined <b>Brain Station 23 PLC</b>
+                    as a Software Engineer-I.
+                  </p>
+                </li>
+              </ol>
+              <button type="button" class="news-toggle" id="news-toggle" aria-expanded="false" aria-controls="news-more">
+                <span>Show all news</span> <i class="fas fa-chevron-down" aria-hidden="true"></i>
+              </button>
+              <script>
+                (function () {
+                  var toggle = document.getElementById("news-toggle");
+                  var more = document.getElementById("news-more");
+                  var label = toggle.querySelector("span");
+                  toggle.addEventListener("click", function () {
+                    var opening = more.hidden;
+                    more.hidden = !opening;
+                    toggle.setAttribute("aria-expanded", String(opening));
+                    label.textContent = opening ? "Show less" : "Show all news";
+                  });
+                })();
+              </script>
+            </section>
+
+            <!-- Selected Publications -->
+            <section class="home-section" aria-labelledby="pubs-title">
+              <h2 class="section-title" id="pubs-title">Selected Publications</h2>
+              <div class="selpub">
+                <div class="selpub-item has-fig">
+                  <div class="pub-body">
+                    <span class="selpub-badge sb-acc">Accepted</span>
+                    <a class="selpub-title" href="https://arxiv.org/abs/2610.40900" target="_blank" rel="noopener">AquaProbe: Efficient Adaptation of Frozen Vision Models for Underwater Images</a>
+                    <p class="selpub-venue"><em>MaCVi Workshop, IEEE/CVF WACV</em>, 2027</p>
+                    <p class="selpub-result"><b>70.1 mIoU</b> with proportional LoRA rank allocation, <b>1.9 points above</b> uniform allocation at the same <b>0.59M</b> adapter-parameter budget.</p>
+                    <p class="selpub-links"><span>[<a href="https://arxiv.org/abs/2610.40900" target="_blank" rel="noopener">Paper</a>]</span> <span>[<a href="https://github.com/Shihabul-Shuvo/Aquaprobe" target="_blank" rel="noopener">Code</a>]</span> <span>[<a href="https://nishi-kanta-paul.github.io/papers/aquaprobe/" target="_blank" rel="noopener">Project Page</a>]</span> <span>[<a href="https://nishi-kanta-paul.github.io/papers/aquaprobe/static/pdf/aquaprobe_poster.pdf" target="_blank" rel="noopener">Poster</a>]</span> <span>[<a href="https://nishi-kanta-paul.github.io/papers/aquaprobe/static/pdf/aquaprobe_slides.pdf" target="_blank" rel="noopener">Slides</a>]</span></p>
+                  </div>
+                  <a class="paper-fig" href="/assets/img/papers/aquaprobe.webp" target="_blank" rel="noopener" aria-haspopup="dialog"
+                     aria-label="Enlarge the AquaProbe architecture figure"
+                     data-fig-title="AquaProbe" data-fig-label="Model architecture &middot; Figure 2"
+                     data-fig-paper="https://arxiv.org/abs/2610.40900"
+                     data-fig-caption="The measured divergence profile sets each block&rsquo;s LoRA rank under a fixed budget. The rank-allocated encoder feeds a linear decoder, and a router selects among nested per-cluster prefixes when the profile is condition dependent.">
+                    <img src="/assets/img/papers/thumb/aquaprobe.webp" width="520" height="257" loading="lazy" decoding="async" alt="Architecture diagram of AquaProbe: rank allocation, a frozen encoder with LoRA, a linear decoder, and conditioned routing." />
+                    <span class="paper-fig-hint" aria-hidden="true"><i class="fas fa-expand-alt"></i></span>
+                  </a>
+                </div>
+                <div class="selpub-item has-fig">
+                  <div class="pub-body">
+                    <span class="selpub-badge sb-acc">Accepted</span>
+                    <a class="selpub-title" href="https://arxiv.org/abs/2610.40913" target="_blank" rel="noopener">Coupled or Independent? Fault Coupling in Agentic Medical Vision Systems</a>
+                    <p class="selpub-venue"><em>FABRIC Workshop, IEEE/CVF WACV</em>, 2027</p>
+                    <p class="selpub-result">Crop-first retrieval causes <b>55% joint wrong agreement</b> between tool and reasoning channels, capping hard-label disagreement recall at <b>0.29</b>, versus <b>0.57</b> with full-image retrieval.</p>
+                    <p class="selpub-links"><span>[<a href="https://arxiv.org/abs/2610.40913" target="_blank" rel="noopener">Paper</a>]</span> <span>[<a href="https://github.com/Nishi-Kanta-Paul/Coupled-or-Independent" target="_blank" rel="noopener">Code</a>]</span> <span>[<a href="https://nishi-kanta-paul.github.io/papers/coupled-or-independent/" target="_blank" rel="noopener">Project Page</a>]</span> <span>[<a href="https://nishi-kanta-paul.github.io/papers/coupled-or-independent/static/pdf/coupled_or_independent_poster.pdf" target="_blank" rel="noopener">Poster</a>]</span> <span>[<a href="https://nishi-kanta-paul.github.io/papers/coupled-or-independent/static/pdf/coupled_or_independent_slides.pdf" target="_blank" rel="noopener">Slides</a>]</span></p>
+                  </div>
+                  <a class="paper-fig" href="/assets/img/papers/coupled.webp" target="_blank" rel="noopener" aria-haspopup="dialog"
+                     aria-label="Enlarge the pipeline figure for Coupled or Independent?"
+                     data-fig-title="Coupled or Independent?" data-fig-label="System overview &middot; Figure 1"
+                     data-fig-paper="https://arxiv.org/abs/2610.40913"
+                     data-fig-caption="The perturbed image reaches the tool channel (segmentation, BiomedCLIP retrieval) and the reasoning channel (a frozen reasoner in a ReAct loop); only the pipeline order differs. Under full-image retrieval the channels disagree and the check fires; under crop-first retrieval both fail alike and the check stays silent. The retrieved tiles and predictions illustrate modal experimental outcomes, not a logged end-to-end execution.">
+                    <img src="/assets/img/papers/thumb/coupled.webp" width="520" height="294" loading="lazy" decoding="async" alt="System diagram comparing full-image and crop-first retrieval in an agentic medical vision pipeline, with a disagreement check between tool and reasoning channels." />
+                    <span class="paper-fig-hint" aria-hidden="true"><i class="fas fa-expand-alt"></i></span>
+                  </a>
+                </div>
               </div>
-              <a class="paper-fig" href="/assets/img/papers/aquaprobe.webp" target="_blank" rel="noopener" aria-haspopup="dialog"
-                 aria-label="Enlarge the AquaProbe architecture figure"
-                 data-fig-title="AquaProbe" data-fig-label="Model architecture &middot; Figure 2"
-                 data-fig-paper="https://arxiv.org/abs/2610.40900"
-                 data-fig-caption="The measured divergence profile sets each block&rsquo;s LoRA rank under a fixed budget. The rank-allocated encoder feeds a linear decoder, and a router selects among nested per-cluster prefixes when the profile is condition dependent.">
-                <img src="/assets/img/papers/thumb/aquaprobe.webp" width="520" height="257" loading="lazy" decoding="async" alt="Architecture diagram of AquaProbe: rank allocation, a frozen encoder with LoRA, a linear decoder, and conditioned routing." />
-                <span class="paper-fig-hint" aria-hidden="true"><i class="fas fa-expand-alt"></i></span>
-              </a>
-            </div>
-            <div class="selpub-item has-fig">
-              <div class="pub-body">
-                <span class="selpub-badge sb-acc">Accepted</span>
-                <a class="selpub-title" href="https://arxiv.org/abs/2610.40913" target="_blank" rel="noopener">Coupled or Independent? Fault Coupling in Agentic Medical Vision Systems</a>
-                <p class="selpub-venue"><em>FABRIC Workshop, IEEE/CVF WACV</em>, 2027</p>
-                <p class="selpub-result">Crop-first retrieval causes <b>55% joint wrong agreement</b> between tool and reasoning channels, capping hard-label disagreement recall at <b>0.29</b>, versus <b>0.57</b> with full-image retrieval.</p>
-                <p class="selpub-links"><span>[<a href="https://arxiv.org/abs/2610.40913" target="_blank" rel="noopener">Paper</a>]</span> <span>[<a href="https://github.com/Nishi-Kanta-Paul/Coupled-or-Independent" target="_blank" rel="noopener">Code</a>]</span> <span>[<a href="https://nishi-kanta-paul.github.io/papers/coupled-or-independent/" target="_blank" rel="noopener">Project Page</a>]</span> <span>[<a href="https://nishi-kanta-paul.github.io/papers/coupled-or-independent/static/pdf/coupled_or_independent_poster.pdf" target="_blank" rel="noopener">Poster</a>]</span> <span>[<a href="https://nishi-kanta-paul.github.io/papers/coupled-or-independent/static/pdf/coupled_or_independent_slides.pdf" target="_blank" rel="noopener">Slides</a>]</span></p>
-              </div>
-              <a class="paper-fig" href="/assets/img/papers/coupled.webp" target="_blank" rel="noopener" aria-haspopup="dialog"
-                 aria-label="Enlarge the pipeline figure for Coupled or Independent?"
-                 data-fig-title="Coupled or Independent?" data-fig-label="System overview &middot; Figure 1"
-                 data-fig-paper="https://arxiv.org/abs/2610.40913"
-                 data-fig-caption="The perturbed image reaches the tool channel (segmentation, BiomedCLIP retrieval) and the reasoning channel (a frozen reasoner in a ReAct loop); only the pipeline order differs. Under full-image retrieval the channels disagree and the check fires; under crop-first retrieval both fail alike and the check stays silent. The retrieved tiles and predictions illustrate modal experimental outcomes, not a logged end-to-end execution.">
-                <img src="/assets/img/papers/thumb/coupled.webp" width="520" height="294" loading="lazy" decoding="async" alt="System diagram comparing full-image and crop-first retrieval in an agentic medical vision pipeline, with a disagreement check between tool and reasoning channels." />
-                <span class="paper-fig-hint" aria-hidden="true"><i class="fas fa-expand-alt"></i></span>
-              </a>
-            </div>
+              <p class="mt-3 mb-0">
+                <a class="selpub-all" href="/publication/">View all 16 publications &rarr;</a>
+              </p>
+            </section>
           </div>
-          <p class="mt-3 mb-0">
-            <a class="selpub-all" href="/publication/">View all 16 publications &rarr;</a>
-          </p>
+
+          <!-- Sidebar -->
+          <aside class="col-lg-4">
+            <div class="side">
+              <section class="side-card" aria-labelledby="roles-title">
+                <h2 class="side-title" id="roles-title">Current roles</h2>
+                <ul class="role-list">
+                  <li>
+                    <span class="role-icon" aria-hidden="true"><i class="fas fa-flask"></i></span>
+                    <div>
+                      <span class="role-title">Founder &amp; Research Lead</span>
+                      <span class="role-org">NIMISHES Lab</span>
+                      <a class="role-link" href="https://nimishes-lab.vercel.app/" target="_blank" rel="noopener">Lab website <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="role-icon" aria-hidden="true"><i class="fas fa-university"></i></span>
+                    <div>
+                      <span class="role-title">Remote Research Assistant</span>
+                      <span class="role-org">Washington State University</span>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="role-icon" aria-hidden="true"><i class="fas fa-microscope"></i></span>
+                    <div>
+                      <span class="role-title">Research Assistant</span>
+                      <span class="role-org">Elite Research Lab</span>
+                      <a class="role-link" href="https://elitelab.ai/team/research" target="_blank" rel="noopener">Team page <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="role-icon" aria-hidden="true"><i class="fas fa-code"></i></span>
+                    <div>
+                      <span class="role-title">Software Engineer II</span>
+                      <span class="role-org">Brain Station 23 PLC</span>
+                      <a class="role-link" href="https://brainstation-23.com/" target="_blank" rel="noopener">Company website <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="role-icon" aria-hidden="true"><i class="fas fa-chalkboard-teacher"></i></span>
+                    <div>
+                      <span class="role-title">Adjunct Lecturer</span>
+                      <span class="role-org">International Standard University</span>
+                      <a class="role-link" href="https://www.isu.ac.bd/faculty/5/10/4657/Nishi%20Kanta%20Paul" target="_blank" rel="noopener">Faculty profile <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+                    </div>
+                  </li>
+                </ul>
+              </section>
+
+              <section class="side-card" aria-labelledby="interests-title">
+                <h2 class="side-title" id="interests-title">Research interests</h2>
+                <ul class="chips">
+                  <li class="chip">Medical Imaging</li>
+                  <li class="chip">Biosignals &amp; EEG</li>
+                  <li class="chip">Efficient Deep Learning</li>
+                  <li class="chip">Explainable AI</li>
+                  <li class="chip">Computer Vision</li>
+                  <li class="chip">Trustworthy AI</li>
+                  <li class="chip">Large Language Models</li>
+                </ul>
+              </section>
+
+              <section class="side-card" aria-labelledby="edu-title">
+                <h2 class="side-title" id="edu-title">Education</h2>
+                <p class="side-text">
+                  <b>B.Sc. in Computer Science and Engineering</b><br />
+                  Ahsanullah University of Science and Technology, 2020&ndash;2024<br />
+                  CGPA 3.749/4.00 &middot; Ranked 7th of 100
+                </p>
+              </section>
+
+              <section class="side-card" aria-labelledby="contact-title">
+                <h2 class="side-title" id="contact-title">Contact</h2>
+                <p class="side-text">Open to research collaborations.</p>
+                <a class="side-email" href="mailto:nishikantapaul108@gmail.com">nishikantapaul108@gmail.com</a>
+              </section>
+            </div>
+          </aside>
         </div>
       </div>
-    </div>
+    </main>
 
     <!-- Footer -->
-    <footer class="fixed-bottom">
-      <div class="container mt-0">
-        © Copyright 2025 Nishi Kanta Paul. Powered by
-        <a
-          href="https://jekyllrb.com/"
-          target="_blank"
-          rel="noopener noreferrer"
-          >Jekyll</a
-        >
-        with
-        <a
-          href="https://github.com/alshedivat/al-folio"
-          target="_blank"
-          rel="noopener noreferrer"
-          >al-folio</a
-        >
-        theme. Hosted by
-        <a
-          href="https://pages.github.com/"
-          target="_blank"
-          rel="noopener noreferrer"
-          >GitHub Pages</a
-        >.
+    <footer class="site-footer">
+      <div class="container site-footer-inner">
+        <p>&copy; 2026 Nishi Kanta Paul &middot; Built with <a href="https://github.com/alshedivat/al-folio" target="_blank" rel="noopener noreferrer">al-folio</a>, hosted on <a href="https://pages.github.com/" target="_blank" rel="noopener noreferrer">GitHub Pages</a></p>
+        <ul class="site-footer-links">
+          <li><a href="mailto:nishikantapaul108@gmail.com" title="Email" aria-label="Email"><i class="fas fa-envelope"></i></a></li>
+          <li><a href="https://scholar.google.com/citations?user=tn-UPUAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a></li>
+          <li><a href="https://github.com/Nishi-Kanta-Paul" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a></li>
+          <li><a href="https://www.linkedin.com/in/paul72/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+        </ul>
       </div>
     </footer>
 
