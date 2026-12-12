@@ -623,6 +623,29 @@ html[data-theme="dark"] .post .card .card-body h5.text-primary { color: var(--mu
   color: var(--ink);
 }
 .rank-pill.top { background: var(--accent-soft); color: var(--accent); }
+/* Contest results: certificate and standings links side by side; standings always last so it lines up. */
+.verify-links { display: inline-flex; flex-wrap: wrap; justify-content: flex-end; gap: .3rem 1.1rem; white-space: nowrap; }
+/* On phones each result becomes a small card: contest and rank, then team, then the links. */
+@media (max-width: 575.98px) {
+  .np-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .np-table, .np-table tbody { display: block; }
+  .np-table tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: .3rem .75rem;
+    padding: .85rem 1rem;
+    border-top: 1px solid var(--surface-2);
+  }
+  .np-table tbody tr:first-child { border-top: 0; }
+  .np-table td, .np-table td:last-child { display: block; padding: 0; border: 0; text-align: left; }
+  .np-table tbody tr:hover td { background: none; }
+  .np-table td:nth-child(1) { grid-column: 1; grid-row: 1; line-height: 1.4; }
+  .np-table td:nth-child(3) { grid-column: 2; grid-row: 1; }
+  .np-table td:nth-child(2) { grid-column: 1 / -1; grid-row: 2; font-size: .86rem; color: var(--muted); }
+  .np-table td:nth-child(2)::before { content: "Team: "; color: var(--faint); }
+  .np-table td:nth-child(4) { grid-column: 1 / -1; grid-row: 3; }
+  .verify-links { justify-content: flex-start; }
+}
 
 .link-list { margin: 0; padding: 0; list-style: none; border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-sm); overflow: hidden; }
 .link-list li { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .85rem 1.1rem; border-top: 1px solid var(--surface-2); }
@@ -733,7 +756,6 @@ html[data-theme="dark"] .post .card .card-body h5.text-primary { color: var(--mu
   .cp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
   .cp-card { padding: .9rem 1rem; }
   .cp-value { font-size: 1.5rem; }
-  .np-table th, .np-table td { padding: .75rem .8rem; }
 }
 
 /* Experience: date and office location on one line, wrapping on narrow screens. */
