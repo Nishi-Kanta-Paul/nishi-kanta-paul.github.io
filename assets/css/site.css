@@ -711,6 +711,9 @@ html[data-theme="dark"] .post .card .card-body h5.text-primary { color: var(--mu
   .honor-link { margin-left: 1.95rem; }
 }
 .honor-list b { color: var(--ink); }
+/* Languages reuse the honours list layout, with the education icon colour instead of the award amber. */
+.lang-list > li > i { color: var(--accent); }
+.lang-list .honor-link i { font-size: .8rem; }
 
 /* ---------- CV ---------- */
 
