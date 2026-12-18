@@ -775,3 +775,16 @@ html[data-theme="dark"] .post .card .card-body h5.text-primary { color: var(--mu
   .hero-links { gap: .5rem 1.1rem; }
   .hero-links a { font-size: .9rem; gap: .4rem; }
 }
+
+
+/* Compact publication summary and keyboard-accessible supporting details. */
+.publication-summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .65rem; margin-top: 1rem; }
+.publication-summary a { color: var(--muted); }
+.publication-summary a:hover { color: var(--accent); }
+.experience-details { border-top: 1px solid var(--border); padding-top: .9rem; }
+.experience-details > summary,
+.publication-resources > summary { width: fit-content; max-width: 100%; cursor: pointer; color: var(--accent); font-size: .9rem; font-weight: 600; }
+.experience-details > summary:hover,
+.publication-resources > summary:hover { text-decoration: underline; text-underline-offset: 3px; }
+.publication-resources { margin-top: .65rem; }
+.publication-resources > summary { font-size: .82rem; }

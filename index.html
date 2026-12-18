@@ -234,10 +234,8 @@
               <h1 class="hero-name" id="hero-name">Nishi Kanta Paul</h1>
               <p class="hero-role">Medical AI Researcher &middot; Software Engineer</p>
               <p class="hero-lead">
-                I develop <b>efficient, explainable deep learning</b> for <b>medical imaging</b> and
-                <b>biosignals</b>, as Founder &amp; Research Lead of
-                <b>NIMISHES Lab</b>
-                and a Research Assistant at <b>Washington State University</b>.
+                I study the reliability and efficiency of medical AI, focusing on failure detection,
+                privacy-preserving imaging, and lightweight segmentation.
               </p>
               <div class="hero-cta">
                 <div class="hero-actions">
@@ -267,45 +265,68 @@
             <section class="home-section about" aria-labelledby="about-title">
               <h2 class="section-title" id="about-title">About</h2>
               <p>
-                At <b>NIMISHES Lab</b>,
-                the independent lab I founded in 2026, I lead research on AI-driven medical imaging and
-                intelligent healthcare systems. I am also a <b>Research Assistant at Washington State
-                University</b>, working on Anomaly-Aware ForensiBlock under Prof. Asma Jodeiri Akbarfam.
+                I founded NIMISHES Lab in 2026 and am a remote Research Assistant at Washington State
+                University, where I work on explainable digital forensics. I graduated in Computer Science
+                and Engineering from Ahsanullah University of Science and Technology in 2024.
               </p>
-              <p>
-                My research spans EEG sleep staging, EEG&ndash;fMRI decoding, wearable signal modelling for
-                Parkinson&rsquo;s disease, diabetic retinopathy grading, chest X-ray grounding and anonymization,
-                and explainable forensic AI.
+              <p class="publication-summary">
+                <a href="/publication/"><strong>8</strong> published/accepted</a>
+                <span aria-hidden="true">&middot;</span>
+                <a href="/publication/"><strong>7</strong> under review</a>
               </p>
-              <p>
-                I also work as a <b>Software Engineer II at Brain Station 23 PLC</b> and an Adjunct Lecturer in the
-                Department of AI &amp; Data Science at
-                International Standard University,
-                and graduated from Ahsanullah University of Science and Technology, ranked 7th of 93.
-              </p>
+            </section>
 
-              <ul class="stats" aria-label="Research output">
-                <li class="stat">
-                  <span class="stat-num">17</span>
-                  <span class="stat-label">Research papers</span>
-                  <span class="stat-sub">Medical imaging, biosignals and trustworthy AI</span>
-                </li>
-                <li class="stat">
-                  <span class="stat-num">8</span>
-                  <span class="stat-label">Published or accepted</span>
-                  <span class="stat-sub">IEEE BECITHCON, iCONEECT, IEEE iCACCESS, and WACV and AAAI workshops</span>
-                </li>
-                <li class="stat">
-                  <span class="stat-num">7</span>
-                  <span class="stat-label">Under review</span>
-                  <span class="stat-sub">BMC Bioinformatics, IPMI, MIDL and IEEE ISBI</span>
-                </li>
-                <li class="stat">
-                  <span class="stat-num">2</span>
-                  <span class="stat-label">In preparation</span>
-                  <span class="stat-sub">MICCAI and IEEE Access</span>
-                </li>
-              </ul>
+            <!-- Selected Research -->
+            <section class="home-section" aria-labelledby="pubs-title">
+              <h2 class="section-title" id="pubs-title">Selected Research</h2>
+              <div class="selpub">
+                <div class="selpub-item has-fig">
+                  <div class="pub-body">
+                    <span class="selpub-badge sb-acc">Accepted</span>
+                    <a class="selpub-title" href="https://arxiv.org/abs/2610.40913" target="_blank" rel="noopener">Coupled or Independent? Fault Coupling in Agentic Medical Vision Systems</a>
+                    <p class="selpub-venue"><em>FABRIC Workshop, IEEE/CVF WACV</em>, 2027 &middot; First author</p>
+                    <p class="selpub-result">Crop-first retrieval causes <b>55% joint wrong agreement</b> between tool and reasoning channels, capping hard-label disagreement recall at <b>0.29</b>, versus <b>0.57</b> with full-image retrieval.</p>
+                    <p class="selpub-links"><span>[<a href="https://arxiv.org/abs/2610.40913" target="_blank" rel="noopener">Paper</a>]</span> <span>[<a href="https://github.com/Nishi-Kanta-Paul/Coupled-or-Independent" target="_blank" rel="noopener">Code</a>]</span></p>
+                  </div>
+                  <a class="paper-fig" href="/assets/img/papers/coupled.webp" target="_blank" rel="noopener" aria-haspopup="dialog"
+                     aria-label="Enlarge the pipeline figure for Coupled or Independent?"
+                     data-fig-title="Coupled or Independent?" data-fig-label="System overview &middot; Figure 1"
+                     data-fig-paper="https://arxiv.org/abs/2610.40913"
+                     data-fig-caption="The perturbed image reaches the tool channel (segmentation, BiomedCLIP retrieval) and the reasoning channel (a frozen reasoner in a ReAct loop); only the pipeline order differs. Under full-image retrieval the channels disagree and the check fires; under crop-first retrieval both fail alike and the check stays silent. The retrieved tiles and predictions illustrate modal experimental outcomes, not a logged end-to-end execution.">
+                    <img src="/assets/img/papers/thumb/coupled.webp" width="520" height="294" loading="lazy" decoding="async" alt="System diagram comparing full-image and crop-first retrieval in an agentic medical vision pipeline, with a disagreement check between tool and reasoning channels." />
+                    <span class="paper-fig-hint" aria-hidden="true"><i class="fas fa-expand-alt"></i></span>
+                  </a>
+                </div>
+                <div class="selpub-item has-fig">
+                  <div class="pub-body">
+                    <span class="selpub-badge sb-rev">Under review</span>
+                    <a class="selpub-title" href="https://arxiv.org/abs/2610.40722" target="_blank" rel="noopener">LAPIS: Clinically Constrained Patient-Identity Residual Learning for Chest X-Ray Anonymization</a>
+                    <p class="selpub-venue"><em>IEEE ISBI</em>, 2027 &middot; First author</p>
+                    <p class="selpub-result">Reduced patient re-identification AUC from <b>0.961 to 0.791</b>, with a <b>0.012</b> reduction in diagnostic macro-AUROC relative to the reconstruction baseline.</p>
+                    <p class="selpub-links"><span>[<a href="https://arxiv.org/abs/2610.40722" target="_blank" rel="noopener">Paper</a>]</span></p>
+                  </div>
+                  <a class="paper-fig" href="/assets/img/papers/lapis.webp" target="_blank" rel="noopener" aria-haspopup="dialog"
+                           aria-label="Enlarge the LAPIS architecture figure"
+                           data-fig-title="LAPIS" data-fig-label="Model architecture &middot; Figure 1"
+                           data-fig-paper="https://arxiv.org/abs/2610.40722"
+                           data-fig-caption="(a) A semi-orthogonal basis splits the latent into a patient-identity residual and a clinical complement. (b) The decoder is trained on cross-patient residual swaps. (c) A metric loss makes the residual patient-discriminative while a spatial adversary suppresses identity in the clinical complement. The output card is schematic, not a model prediction.">
+                            <img src="/assets/img/papers/thumb/lapis.webp" width="520" height="216" loading="lazy" decoding="async" alt="Architecture diagram of LAPIS: latent decomposition, replacement-aware training, and identity residual learning on chest radiographs." />
+                            <span class="paper-fig-hint" aria-hidden="true"><i class="fas fa-expand-alt"></i></span>
+                        </a>
+                </div>
+                <div class="selpub-item">
+                  <div class="pub-body">
+                    <span class="selpub-badge sb-rev">Under review</span>
+                    <a class="selpub-title" href="https://arxiv.org/abs/2611.04409" target="_blank" rel="noopener">LCM-UNet: Scale-Selective Mamba with Reparameterizable Multi-Basis Local Modeling for Lightweight Skin Lesion Segmentation</a>
+                    <p class="selpub-venue"><em>BMC Bioinformatics</em> &middot; Joint first author</p>
+                    <p class="selpub-result">Skin lesion segmentation with only <b>33,474 parameters</b>, reaching <b>88.62% / 89.73% Dice</b> on ISIC 2017 / 2018.</p>
+                    <p class="selpub-links"><span>[<a href="https://arxiv.org/abs/2611.04409" target="_blank" rel="noopener">Paper</a>]</span></p>
+                  </div>
+                </div>
+              </div>
+              <p class="mt-3 mb-0">
+                <a class="selpub-all" href="/publication/">View all 17 publications &rarr;</a>
+              </p>
             </section>
 
             <!-- News -->
@@ -362,7 +383,7 @@
                   </p>
                 </li>
                 <li class="news-item">
-                  <span class="news-date">May 18, 2025</span>
+                  <span class="news-date">March 2025</span>
                   <p class="news-text">
                     Joined <b>Brain Station 23 PLC</b>
                     as a Software Engineer-I.
@@ -387,49 +408,6 @@
               </script>
             </section>
 
-            <!-- Selected Publications -->
-            <section class="home-section" aria-labelledby="pubs-title">
-              <h2 class="section-title" id="pubs-title">Selected Publications</h2>
-              <div class="selpub">
-                <div class="selpub-item has-fig">
-                  <div class="pub-body">
-                    <span class="selpub-badge sb-acc">Accepted</span>
-                    <a class="selpub-title" href="https://arxiv.org/abs/2610.40900" target="_blank" rel="noopener">AquaProbe: Efficient Adaptation of Frozen Vision Models for Underwater Images</a>
-                    <p class="selpub-venue"><em>MaCVi Workshop, IEEE/CVF WACV</em>, 2027</p>
-                    <p class="selpub-result"><b>70.1 mIoU</b> with proportional LoRA rank allocation, <b>1.9 points above</b> uniform allocation at the same <b>0.59M</b> adapter-parameter budget.</p>
-                    <p class="selpub-links"><span>[<a href="https://arxiv.org/abs/2610.40900" target="_blank" rel="noopener">Paper</a>]</span> <span>[<a href="https://github.com/Shihabul-Shuvo/Aquaprobe" target="_blank" rel="noopener">Code</a>]</span> <span>[<a href="https://nishi-kanta-paul.github.io/papers/aquaprobe/" target="_blank" rel="noopener">Project Page</a>]</span> <span>[<a href="https://nishi-kanta-paul.github.io/papers/aquaprobe/static/pdf/aquaprobe_poster.pdf" target="_blank" rel="noopener">Poster</a>]</span> <span>[<a href="https://nishi-kanta-paul.github.io/papers/aquaprobe/static/pdf/aquaprobe_slides.pdf" target="_blank" rel="noopener">Slides</a>]</span></p>
-                  </div>
-                  <a class="paper-fig" href="/assets/img/papers/aquaprobe.webp" target="_blank" rel="noopener" aria-haspopup="dialog"
-                     aria-label="Enlarge the AquaProbe architecture figure"
-                     data-fig-title="AquaProbe" data-fig-label="Model architecture &middot; Figure 2"
-                     data-fig-paper="https://arxiv.org/abs/2610.40900"
-                     data-fig-caption="The measured divergence profile sets each block&rsquo;s LoRA rank under a fixed budget. The rank-allocated encoder feeds a linear decoder, and a router selects among nested per-cluster prefixes when the profile is condition dependent.">
-                    <img src="/assets/img/papers/thumb/aquaprobe.webp" width="520" height="257" loading="lazy" decoding="async" alt="Architecture diagram of AquaProbe: rank allocation, a frozen encoder with LoRA, a linear decoder, and conditioned routing." />
-                    <span class="paper-fig-hint" aria-hidden="true"><i class="fas fa-expand-alt"></i></span>
-                  </a>
-                </div>
-                <div class="selpub-item has-fig">
-                  <div class="pub-body">
-                    <span class="selpub-badge sb-acc">Accepted</span>
-                    <a class="selpub-title" href="https://arxiv.org/abs/2610.40913" target="_blank" rel="noopener">Coupled or Independent? Fault Coupling in Agentic Medical Vision Systems</a>
-                    <p class="selpub-venue"><em>FABRIC Workshop, IEEE/CVF WACV</em>, 2027</p>
-                    <p class="selpub-result">Crop-first retrieval causes <b>55% joint wrong agreement</b> between tool and reasoning channels, capping hard-label disagreement recall at <b>0.29</b>, versus <b>0.57</b> with full-image retrieval.</p>
-                    <p class="selpub-links"><span>[<a href="https://arxiv.org/abs/2610.40913" target="_blank" rel="noopener">Paper</a>]</span> <span>[<a href="https://github.com/Nishi-Kanta-Paul/Coupled-or-Independent" target="_blank" rel="noopener">Code</a>]</span> <span>[<a href="https://nishi-kanta-paul.github.io/papers/coupled-or-independent/" target="_blank" rel="noopener">Project Page</a>]</span> <span>[<a href="https://nishi-kanta-paul.github.io/papers/coupled-or-independent/static/pdf/coupled_or_independent_poster.pdf" target="_blank" rel="noopener">Poster</a>]</span> <span>[<a href="https://nishi-kanta-paul.github.io/papers/coupled-or-independent/static/pdf/coupled_or_independent_slides.pdf" target="_blank" rel="noopener">Slides</a>]</span></p>
-                  </div>
-                  <a class="paper-fig" href="/assets/img/papers/coupled.webp" target="_blank" rel="noopener" aria-haspopup="dialog"
-                     aria-label="Enlarge the pipeline figure for Coupled or Independent?"
-                     data-fig-title="Coupled or Independent?" data-fig-label="System overview &middot; Figure 1"
-                     data-fig-paper="https://arxiv.org/abs/2610.40913"
-                     data-fig-caption="The perturbed image reaches the tool channel (segmentation, BiomedCLIP retrieval) and the reasoning channel (a frozen reasoner in a ReAct loop); only the pipeline order differs. Under full-image retrieval the channels disagree and the check fires; under crop-first retrieval both fail alike and the check stays silent. The retrieved tiles and predictions illustrate modal experimental outcomes, not a logged end-to-end execution.">
-                    <img src="/assets/img/papers/thumb/coupled.webp" width="520" height="294" loading="lazy" decoding="async" alt="System diagram comparing full-image and crop-first retrieval in an agentic medical vision pipeline, with a disagreement check between tool and reasoning channels." />
-                    <span class="paper-fig-hint" aria-hidden="true"><i class="fas fa-expand-alt"></i></span>
-                  </a>
-                </div>
-              </div>
-              <p class="mt-3 mb-0">
-                <a class="selpub-all" href="/publication/">View all 16 publications &rarr;</a>
-              </p>
-            </section>
           </div>
 
           <!-- Sidebar -->
