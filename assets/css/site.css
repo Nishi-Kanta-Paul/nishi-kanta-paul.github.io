@@ -733,6 +733,7 @@ html[data-theme="dark"] .post .card .card-body h5.text-primary { color: var(--mu
 .pub-tag { color: var(--accent); }
 .pub-metric { background: var(--accent-soft) !important; color: var(--accent) !important; }
 .pub-item, .selpub-item { border-left-width: 3px; border-radius: var(--radius-sm); }
+.pub-item[id] { scroll-margin-top: calc(var(--nav-h) + 16px); }
 .pub-list { margin-bottom: 3rem; }
 
 /* Paper links. The markup wraps each link in literal [brackets]; the brackets drop out (font-size 0
