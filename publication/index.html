@@ -94,6 +94,13 @@
                     border-radius: .25rem; margin-right: .3rem; vertical-align: .08rem;
                     background: rgba(91, 33, 182, .12); color: #5b21b6; }
       html[data-theme="dark"] .pub-metric { background: rgba(196, 181, 253, .18); color: #c4b5fd; }
+      .pub-oral { display: inline-flex; align-items: center; gap: .3rem; font-size: .72rem; font-weight: 700;
+                  text-transform: uppercase; letter-spacing: .05em; padding: .14rem .5rem; border-radius: .25rem;
+                  margin-right: .45rem; vertical-align: .08rem; background: rgba(180, 83, 9, .14); color: #92400e;
+                  border: 1px solid rgba(180, 83, 9, .35); }
+      html[data-theme="dark"] .pub-oral { background: rgba(251, 191, 36, .16); color: #fbbf24; border-color: rgba(251, 191, 36, .4); }
+      .pub-item.is-oral { border-left-color: #b45309; }
+      html[data-theme="dark"] .pub-item.is-oral { border-left-color: #fbbf24; }
       .pub-authors { font-size: .9rem; color: var(--pc-muted); margin: .35rem 0 0; }
       .pub-authors .me { color: var(--pc-text); font-weight: 700; }
       .pub-venue { font-size: .9rem; font-style: italic; color: var(--pc-muted); margin: .2rem 0 0; }
@@ -205,11 +212,11 @@
                 <div class="pub-section" data-status="published">
                     <h3>Published &amp; Accepted</h3>
                     <p class="pub-note">Published and accepted conference and workshop papers.</p>
-                    <div class="pub-item has-fig">
+                    <div class="pub-item has-fig is-oral">
                         <div class="pub-body">
-                            <p class="pub-head"><span class="pub-tag">[WACV 2027 Workshop]</span>Coupled or Independent? Fault Coupling in Agentic Medical Vision Systems.</p>
+                            <p class="pub-head"><span class="pub-tag">[WACV 2027 Workshop]</span><span class="pub-oral"><i class="fas fa-microphone" aria-hidden="true"></i>Oral presentation</span>Coupled or Independent? Fault Coupling in Agentic Medical Vision Systems.</p>
                             <p class="pub-authors"><span class="me">Nishi Kanta Paul</span>, Md Shihabul Islam Shovo, Md Mostafijur Rahman, Jamil Fayyad.</p>
-                            <p class="pub-venue">WACV 2027 Workshop (FABRIC) &middot; Oral</p>
+                            <p class="pub-venue">WACV 2027 Workshop (FABRIC)</p>
                             <p class="pub-links"><span>[<a href="https://arxiv.org/abs/2610.40913" target="_blank" rel="noopener">Paper</a>]</span> <span>[<a href="https://github.com/Nishi-Kanta-Paul/Coupled-or-Independent" target="_blank" rel="noopener">Code</a>]</span></p>
                             <details class="publication-resources">
                                 <summary>More resources</summary>
