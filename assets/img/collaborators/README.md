@@ -5,7 +5,7 @@ Affiliations and names follow the active **Co-authors & Mentors** group in
 <https://nimishes-lab.vercel.app/people>, as checked on 26 December 2026.
 Commented-out people and the separate lab-member group are excluded.
 Henning Müller's two affiliations receive separate cards; repeated institutions
-are shown once with both collaborators' names.
+are shown once. Individual names are available through the linked People page.
 
 These marks identify the affiliations of individual collaborators. They are not
 the portfolio owner's own affiliations or claims of institutional sponsorship.
