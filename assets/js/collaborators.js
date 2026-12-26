@@ -11,7 +11,8 @@
   var motion = window.matchMedia("(prefers-reduced-motion: reduce)");
   var playing = !motion.matches;
   var visible = !("IntersectionObserver" in window);
-  var hovering = false;
+  var interacting = false;
+  var interactionTimer;
   var frame;
   var lastTime;
   var position = 0;
@@ -53,8 +54,9 @@
   function animate(time) {
     if (lastTime !== null) {
       // Cap elapsed time so a suspended tab cannot produce a visible jump.
-      position += Math.min(time - lastTime, 64) * speed / 1000;
-      if (cycleWidth > 0) position %= cycleWidth;
+      // Decreasing scrollLeft moves the visible logos from left to right.
+      position -= Math.min(time - lastTime, 64) * speed / 1000;
+      if (cycleWidth > 0) position = (position + cycleWidth) % cycleWidth;
       track.scrollLeft = position;
     }
     lastTime = time;
@@ -66,17 +68,31 @@
     toggle.setAttribute("aria-label", playing ? "Pause automatic scrolling" : "Start automatic scrolling");
     toggle.querySelector("[data-pause]").toggleAttribute("hidden", !playing);
     toggle.querySelector("[data-play]").toggleAttribute("hidden", playing);
-    if (playing && visible && !hovering && !section.contains(document.activeElement) && !document.hidden) {
+    var keyboardFocus = track.contains(document.activeElement) && document.activeElement.matches(":focus-visible");
+    if (playing && visible && !interacting && !keyboardFocus && !document.hidden) {
       normalize();
       position = track.scrollLeft;
       frame = window.requestAnimationFrame(animate);
     }
   }
 
-  function takeControl() { playing = false; refresh(); }
+  // Manual gestures pause briefly, then the visitor's chosen play state resumes.
+  function suspendInteraction() {
+    window.clearTimeout(interactionTimer);
+    interacting = true;
+    refresh();
+  }
+
+  function resumeInteraction() {
+    window.clearTimeout(interactionTimer);
+    interactionTimer = window.setTimeout(function () {
+      interacting = false;
+      refresh();
+    }, 900);
+  }
 
   function move(direction) {
-    takeControl();
+    suspendInteraction();
     normalize();
     var step = cards[1].offsetLeft - cards[0].offsetLeft;
     var target = track.scrollLeft + direction * step;
@@ -88,11 +104,17 @@
     track.scrollTo({ left: target, behavior: motion.matches ? "instant" : "smooth" });
     var index = Math.round(target / step) % cards.length;
     status.textContent = "Showing " + cards[index].querySelector(".collaborator-name").textContent.trim();
+    resumeInteraction();
   }
 
   document.getElementById("collaborators-prev").addEventListener("click", function () { move(-1); });
   document.getElementById("collaborators-next").addEventListener("click", function () { move(1); });
-  toggle.addEventListener("click", function () { playing = !playing; refresh(); });
+  toggle.addEventListener("click", function () {
+    playing = !playing;
+    interacting = false;
+    window.clearTimeout(interactionTimer);
+    refresh();
+  });
   track.addEventListener("keydown", function (event) {
     if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
       event.preventDefault();
@@ -105,15 +127,17 @@
       settleTimer = window.setTimeout(normalize, 120);
     }
   }, { passive: true });
-  track.addEventListener("pointerdown", takeControl, { passive: true });
+  track.addEventListener("pointerdown", suspendInteraction, { passive: true });
+  window.addEventListener("pointerup", function () { if (interacting) resumeInteraction(); }, { passive: true });
+  window.addEventListener("pointercancel", function () { if (interacting) resumeInteraction(); }, { passive: true });
   track.addEventListener("wheel", function (event) {
-    if (event.deltaX || event.shiftKey) takeControl();
+    if (event.deltaX || event.shiftKey) {
+      suspendInteraction();
+      resumeInteraction();
+    }
   }, { passive: true });
-  track.addEventListener("focusin", takeControl);
-  section.addEventListener("mouseenter", function () { hovering = true; refresh(); });
-  section.addEventListener("mouseleave", function () { hovering = false; refresh(); });
-  section.addEventListener("focusin", refresh);
-  section.addEventListener("focusout", function () { window.setTimeout(refresh, 0); });
+  track.addEventListener("focusin", refresh);
+  track.addEventListener("focusout", function () { window.setTimeout(refresh, 0); });
   document.addEventListener("visibilitychange", refresh);
   motion.addEventListener("change", function () { if (motion.matches) playing = false; refresh(); });
 
@@ -121,7 +145,7 @@
     new IntersectionObserver(function (entries) {
       visible = entries[0].isIntersecting;
       refresh();
-    }, { threshold: .25 }).observe(section);
+    }, { threshold: 0 }).observe(section);
   }
   if ("ResizeObserver" in window) {
     new ResizeObserver(measure).observe(track);
